@@ -43,3 +43,8 @@ There are two communication types:
    - Modules **cannot delete a broadcast**
 
 > Important: Modules CANNOT define communications outside their own namespace. And also, the global namespace can only be defined by the app using `ModuleManager.executeCommunications`
+
+## Flags
+Flags are basically a list of strings that you can apply to your module. This flag technique is usually used to show that a module has implemented an "interface" where the modules that needed that interface can use the module to, well, do stuff.
+
+Flags needed to be claimed using `ComContext.claimFlag(flagName: String)` by a module so it can be able to list every modules (using `ComContext.getFlagNamespaces(): List<String>`) that has that flag in their flags list.
