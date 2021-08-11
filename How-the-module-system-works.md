@@ -9,7 +9,7 @@ A module is a part of the app, it can do **whatever** the app can do. This allow
 ## Host App
 > "The Blokkok host app is empty, why?"
 
-It's because we wanted to make every features of it to be implemented by entirely modules. Not just a module, but a bunch of modules working together to make a fully functional IDE.
+It's because we wanted to make every features of it to be implemented by entirely modules. Not just a module, but a bunch of modules working together to make a fully functional IDE. This way, the user can mix, mash and fit their own modules into the module chain to implement their own feature!
 
 ## Libraries used
 Every modules should have two libraries included in their code, `module-bridge-stub` and `module-interface`.
